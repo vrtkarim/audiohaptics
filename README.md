@@ -11,15 +11,13 @@ The Dart API attaches Android's `HapticGenerator` to the player's audio session.
 
 ## Add it to your app
 
-If your app and the plugin are in sibling folders, add this to your app's `pubspec.yaml`.
+Install the [pub.dev package](https://pub.dev/packages/audiohabtics) from your app's folder.
 
-```yaml
-dependencies:
-  audiohabtics:
-    path: ../audiohabtics
+```sh
+flutter pub add audiohabtics
 ```
 
-Run `flutter pub get` in your app.
+To develop against a local checkout, use a `path` dependency pointing to that checkout instead.
 
 ## Use it with an audio player
 

@@ -1,6 +1,7 @@
 name: audiohabtics
 description: Generate Android haptics from a playing audio session.
 version: 0.0.1
+repository: https://github.com/vrtkarim/audiohaptics
 
 environment:
   sdk: ^3.13.7
